@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>Selected work — Bridge and Light</title>
-<meta name="description" content="A small selection of published Chinese adaptations by Bridge and Light, shown as proof of craft.">
+<meta name="description" content="Five published Chinese pieces by Bridge and Light, each shown with its English source, the Chinese we published, and the choices that made it work.">
 <style>
   :root {
     --ink: #1a1a1a;
@@ -13,6 +13,8 @@
     --muted: #555;
     --rule: #ddd;
     --link: #1a1a1a;
+    --panel: #f1efe8;
+    --zh: "PingFang SC", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "Hiragino Sans GB", serif;
   }
   html { -webkit-text-size-adjust: 100%; }
   body {
@@ -44,39 +46,78 @@
     text-underline-offset: 3px;
   }
   a:hover { text-decoration-thickness: 2px; }
+  [lang="zh"] { font-family: var(--zh); }
+  .breadcrumb {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 0 0 2.5rem;
+  }
   .case {
-    padding: 1.75rem 0;
+    padding: 2rem 0;
     border-top: 1px solid var(--rule);
   }
   .case:last-of-type { border-bottom: 1px solid var(--rule); }
-  .case h2 {
-    font-size: 1.25rem;
-    font-weight: 600;
-    margin: 0 0 0.35rem;
-    line-height: 1.4;
-  }
-  .case h2 a { text-decoration-thickness: 1px; }
-  .case .zh-note {
-    color: var(--muted);
-    font-size: 0.95rem;
-    margin: 0 0 0.75rem;
-  }
-  .case .demonstrates { margin: 0; }
-  .case .demonstrates strong {
-    display: block;
+  .case .mode {
     font-size: 0.8rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--muted);
-    margin-bottom: 0.2rem;
+    margin: 0 0 0.4rem;
   }
+  .case h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem;
+    line-height: 1.4;
+  }
+  .case .zh-title {
+    color: var(--muted);
+    font-size: 1rem;
+    margin: 0 0 0.6rem;
+  }
+  .case .reach {
+    font-size: 0.9rem;
+    margin: 0 0 0.9rem;
+  }
+  .case .about {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .moment {
+    background: var(--panel);
+    border-radius: 4px;
+    padding: 1rem 1.1rem;
+    margin: 1.1rem 0;
+  }
+  .moment .cap {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 0.6rem;
+  }
+  .moment dl {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 0.35rem 0.9rem;
+    margin: 0;
+  }
+  .moment dt {
+    font-size: 0.85rem;
+    color: var(--muted);
+    padding-top: 0.15rem;
+  }
+  .moment dd { margin: 0; }
+  .moment .wrote { font-size: 1.05rem; }
   .case .source {
     color: var(--muted);
     font-size: 0.85rem;
-    margin: 0.9rem 0 0;
+    margin: 0.9rem 0 0.4rem;
   }
   .case .source strong { color: var(--ink); font-weight: 600; }
+  .case .read { font-size: 0.9rem; margin: 0; }
   hr {
     border: 0;
     border-top: 1px solid var(--rule);
@@ -88,64 +129,163 @@
     font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
     font-size: 0.95rem;
   }
+  @media (max-width: 600px) {
+    .moment dl { display: block; }
+    .moment dt { padding-top: 0.6rem; }
+    .moment dt:first-child { padding-top: 0; }
+  }
 </style>
 </head>
 <body>
 <main class="wrap">
 
+<p class="breadcrumb"><a href="../index.html">← Bridge and Light</a></p>
+
 <h1>Selected work</h1>
-<p class="tagline">A few of our own published pieces, shown as proof of craft.</p>
+<p class="tagline">Five pieces we published in Chinese, shown for readers who don't read Chinese.</p>
 
-<p>These are long-form pieces we wrote and published under our own name. They are in Chinese, which is the deliverable and the whole point. You can run any English source through a translation tool in a minute. The trouble is you can't read what comes out, so you have no way to tell whether it is fluent or clumsy, faithful or subtly wrong, before it goes out under your name. The English note under each piece says what it took to get the Chinese right: the reference that had to be made native, the fact a machine would have carried over wrong, the register a diaspora reader trusts. That judgment, in a language you cannot check yourself, is the work.</p>
+<p>You don't need to read Chinese to judge this work. Each case shows the English source, the Chinese we published, and the choices that made it work. Your bilingual reviewer can read the full piece. Each piece is marked as one of our two modes: <strong>Translation</strong> keeps a single work's own words; <strong>Adaptation</strong> turns a talk, interview, documentary or several sources into one long-form piece, with the argument intact.</p>
+<p>These are our own pieces, published under our own name on WeChat in 2026.</p>
 
 <div class="case">
-  <h2><a href="vancouver-is-dying-1.html" lang="zh">当一座城市决定不再保护你</a></h2>
-  <p class="zh-note">Part one of a two-part series built from Aaron Gunn's documentary <em>Vancouver Is Dying</em>: how one of North America's richest and most beautiful cities came to feel unsafe after dark, and what the film argued had gone wrong. Republished in October 2026, ahead of the municipal and provincial elections.</p>
-  <p class="demonstrates"><strong>What it demonstrates</strong>A documentary's case carried to Chinese readers in names and numbers they can check. Our draft had expanded a Chinatown shop's name to 百利厨具; the name on the record is 百利 (Tinland Cookware), so that is what we used. It gave the city's Chinatown grants as a single sum; the city in fact gave about C$387,000 a year, four years running. And because the piece went out during an election campaign, we checked every person in the film against both ballots first, including an analyst the film never names on screen.</p>
+  <p class="mode">Adaptation · a documentary, turned into a two-part essay</p>
+  <h2><em>Vancouver Is Dying</em>, in two parts</h2>
+  <p class="zh-title" lang="zh">当一座城市决定不再保护你 · 对一个成瘾的人，同情该怎么给——温哥华找了二十五年</p>
+  <p class="reach">1,259 reads on WeChat across its July and October 2026 runs, 93% through shared links.</p>
+  <p class="about">Built from Aaron Gunn's documentary. Part one asks how one of North America's richest and most beautiful cities came to feel unsafe after dark. Part two follows twenty-five years of the city's drug policy through Marshall Smith, a former provincial chief of staff who spent five and a half years homeless and addicted, and the two questions on the city's October 2026 ballot.</p>
+  <div class="moment" data-capability="fidelity">
+    <p class="cap">Fidelity to the source's argument</p>
+    <dl>
+      <dt>In the film</dt><dd class="said">“The fact that those things are being said today by advocate groups that are not connected with the pharmaceutical industry is irrelevant, right? It's going to be very dangerous.”</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">他并不是说今天这些倡导团体和制药业有什么瓜葛。他的意思恰恰是：有没有瓜葛，都"无关紧要，这会非常危险"。</dd>
+      <dt>In English</dt><dd class="gloss">He is not saying today's advocacy groups have any ties to the drug industry. His point is precisely that, ties or no ties, it is "irrelevant, this will be very dangerous."</dd>
+      <dt>Why</dt><dd class="why">The speaker says today's advocates are not tied to drugmakers. We kept that limit, so his warning about "safe supply" can't be misread as a conspiracy claim.</dd>
+    </dl>
+  </div>
+  <div class="moment" data-capability="bridging">
+    <p class="cap">Cultural bridging</p>
+    <dl>
+      <dt>In the film</dt><dd class="said">“You want to stigmatize behavior that is destructive to the mind and the body. Drinking and driving is a great example.”</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">这套路数，中文读者并不陌生——醉驾就是一个例子。</dd>
+      <dt>In English</dt><dd class="gloss">Chinese readers know this approach well: drunk driving is one example.</dd>
+      <dt>Why</dt><dd class="why">We added one clause noting that Chinese readers know this approach from drunk driving, so they can test the speaker's claim against their own experience.</dd>
+    </dl>
+  </div>
   <p class="source"><strong>Source</strong> Aaron Gunn's documentary <a href="https://www.youtube.com/watch?v=PT8OU8Yhs_s" target="_blank" rel="noopener noreferrer"><em>Vancouver Is Dying</em></a> (full film).</p>
+  <p class="read"><a href="vancouver-is-dying-1.html">Read the Chinese piece, part one →</a> · <a href="vancouver-is-dying-2.html">part two →</a></p>
 </div>
 
 <div class="case">
-  <h2><a href="vancouver-is-dying-2.html" lang="zh">对一个成瘾的人，同情该怎么给——温哥华找了二十五年</a></h2>
-  <p class="zh-note">Part two: twenty-five years of Vancouver's drug policy, told through Marshall Smith, a former chief of staff in the provincial government who spent five and a half years homeless and addicted on the city's streets, and the two questions on the city's October 2026 ballot.</p>
-  <p class="demonstrates"><strong>What it demonstrates</strong>Getting people right when the source doesn't name them. The film identifies its interviewees only in on-screen captions, and the transcript lost every one. We recovered four from press coverage, Marshall Smith and Cody Hall among them. The four we could not identify are described only by what the film shows, a father, someone in recovery, and never given a name or title they didn't have. The numbers get the same care: overdose deaths are counted province-wide, so the piece credits no city politician for the recent fall to 1,826 deaths in 2025, still more than four times the 1998 count.</p>
-  <p class="source"><strong>Source</strong> Aaron Gunn's documentary <a href="https://www.youtube.com/watch?v=PT8OU8Yhs_s" target="_blank" rel="noopener noreferrer"><em>Vancouver Is Dying</em></a> (full film), with press coverage used to identify the people in it.</p>
-</div>
-
-<div class="case">
-  <h2><a href="kronis-bill-c9.html" lang="zh">橱窗里的那块牌子，是怎么挂上去的</a></h2>
-  <p class="zh-note">On Canada's Bill C-9 and compelled speech, built from MP Tamara Kronis's House of Commons speech and framed through Václav Havel's parable of the greengrocer (<em>The Power of the Powerless</em>).</p>
-  <p class="demonstrates"><strong>What it demonstrates</strong>A dense religious-freedom and free-speech argument rebuilt so a Chinese reader meets it at full weight, not as a footnote. Havel's greengrocer is a state-shop manager, a small cog, not a private owner, and his whole point rests on that. Reach for the wrong word and the argument quietly collapses, which is exactly what a machine translation does. We checked it against Havel's own text, along with the 1978 essay date, the Keegstra ruling, and the riding names around it.</p>
-  <p class="source"><strong>Source</strong> Two House of Commons speeches on Bill C-9: <a href="https://www.youtube.com/watch?v=yhwwXcdQHIo" target="_blank" rel="noopener noreferrer">“Can the State ‘Edit the Bible’?”</a> and <a href="https://www.youtube.com/watch?v=NlXlJVFMf7E" target="_blank" rel="noopener noreferrer">“The state must not edit the Bible.”</a></p>
-</div>
-
-<div class="case">
-  <h2><a href="findlay-bc-conservative.html" lang="zh">Findlay 律师，与她想关掉的那些诊所</a></h2>
-  <p class="zh-note">An interview-based profile of Kerry-Lynne Findlay, the lawyer who went on to lead the BC Conservative Party, and the provincial laws she is working to unwind. Researched and published independently, under our own name.</p>
-  <p class="demonstrates"><strong>What it demonstrates</strong>The piece where a real politician's name, record, votes, and legal detail all have to be exact. A generic tool, pushed to localize, invents a Chinese name for a figure who has none and carries forward whatever the draft got wrong: an award misidentified, a tenure miscounted, an organization renamed. We refused to invent a Chinese name and used her English one, and corrected roughly a dozen name and record errors before it published. Under a party leader's name, one wrong fact is the whole risk.</p>
-  <p class="source"><strong>Source</strong> A BC Conservative leadership-campaign interview: <a href="https://youtu.be/nOxMFFtSU9Y" target="_blank" rel="noopener noreferrer">the Findlay-Elston interview</a>.</p>
-</div>
-
-<div class="case">
-  <h2><a href="poilievre.html" lang="zh">那栋曾经一份工资就买得起的房子</a></h2>
-  <p class="zh-note">A federal political-economy argument built from Pierre Poilievre's (博励治) long-form interviews, the <em>Diary of a CEO</em> conversation chief among them: housing, inflation, and energy read as one connected story.</p>
-  <p class="demonstrates"><strong>What it demonstrates</strong>An economic argument carried as a single narrative a Chinese reader will both follow and feel, which survives only when it is re-created, not translated. It also shows where errors actually enter: a source gets summarized before anyone translates, and the summary is where a fact slips. One summary had Poilievre growing up in Ottawa; the recording has him in suburban Calgary, "electricians and oil workers on our street." We verify against the original interview, not the summary, so the wrong fact never reaches the reader.</p>
+  <p class="mode">Adaptation · three long-form interviews, turned into one essay</p>
+  <h2>The house one paycheque used to buy</h2>
+  <p class="zh-title" lang="zh">那栋曾经一份工资就买得起的房子</p>
+  <p class="reach">732 reads on WeChat, 98% through shared links.</p>
+  <p class="about">Pierre Poilievre's case on housing, inflation and energy, read as one connected story and built from three of his long-form interviews.</p>
+  <div class="moment" data-capability="voice">
+    <p class="cap">The author's voice, carried across interviews</p>
+    <dl>
+      <dt>He said</dt><dd class="said">“If man is not capable of deciding for himself, surely he's not capable of deciding for others.” (<em>Diary of a CEO</em>)<br>“If you cannot trust a man to govern himself, how can you trust him to govern for others?” (Joe Rogan)</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">如果一个人没有能力替自己做决定，那他怎么可能有能力替别人做决定。</dd>
+      <dt>In English</dt><dd class="gloss">If a person has no ability to make decisions for himself, how could he possibly have the ability to make decisions for others?</dd>
+      <dt>Why</dt><dd class="why">He made this point on two different shows. The Chinese states it once, in his compact if-then shape, so lines drawn from separate interviews still sound like one speaker.</dd>
+    </dl>
+  </div>
+  <div class="moment" data-capability="calques">
+    <p class="cap">Calques and translatese removed</p>
+    <dl>
+      <dt>He said</dt><dd class="said">“My fear is that we become the frog in boiling water”</dd>
+      <dt>Word for word</dt><dd class="literal">“A frog in boiling water”, which a Chinese reader pictures scalded at once, not slowly heated without noticing.</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">我怕我们变成温水里的那只青蛙。</dd>
+      <dt>In English</dt><dd class="gloss">I fear we become that frog in warm water.</dd>
+      <dt>Why</dt><dd class="why">The Chinese fable is the frog in <em>warm</em> water. We used the native form, so the image carries his meaning instantly.</dd>
+    </dl>
+  </div>
   <p class="source"><strong>Source</strong> Three long-form interviews: <a href="https://youtu.be/9JxaESJIGO0" target="_blank" rel="noopener noreferrer">Diary of a CEO</a>, <a href="https://youtu.be/JtbGgSwuE_U" target="_blank" rel="noopener noreferrer">Joe Rogan #2470</a>, and <a href="https://youtu.be/yYXMTlcKvN0" target="_blank" rel="noopener noreferrer">Triggernometry</a>.</p>
+  <p class="read"><a href="poilievre.html">Read the Chinese piece →</a></p>
 </div>
 
 <div class="case">
-  <h2><a href="christianity-shaped-the-west.html" lang="zh">尼采说“上帝死了”，但几乎没人知道他接下来说了什么</a></h2>
-  <p class="zh-note">A long-form essay on Nietzsche's "God is dead" and what he said next, built around the atheist historian Tom Holland (<em>Dominion</em>), who set out to show Christianity no longer mattered and wrote himself to the edge of faith.</p>
-  <p class="demonstrates"><strong>What it demonstrates</strong>The hardest test of the craft: literary and intellectual register held to the standard of contemporary Chinese essay writing. A machine gets the words right and the voice wrong, and a diaspora reader hears the difference in a single sentence. This is our register benchmark, the piece that answers whether an adaptation reads as native prose or as translation.</p>
-  <p class="source"><strong>Source</strong> Tom Holland's <em>Dominion</em>, plus interviews and commentary on its thesis: <a href="https://www.thepullrequest.com/p/christ-and-his-endless-resurrections-09a" target="_blank" rel="noopener noreferrer">“Christ and His Endless Resurrections”</a> (The Pull Request), a <a href="https://www.thefp.com/p/tom-holland-historian-christianity-west-world-christmas" target="_blank" rel="noopener noreferrer">Free Press interview</a> with Holland, and a <a href="https://www.thegospelcoalition.org/reviews/dominion-christian-revolution-tom-holland/" target="_blank" rel="noopener noreferrer"><em>Dominion</em> review</a> from The Gospel Coalition.</p>
+  <p class="mode">Adaptation · a book and its debate, turned into one essay</p>
+  <h2>Nietzsche said "God is dead." Almost no one knows what he said next.</h2>
+  <p class="zh-title" lang="zh">尼采说“上帝死了”，但几乎没人知道他接下来说了什么</p>
+  <p class="reach">584 reads on WeChat, 86% through shared links.</p>
+  <p class="about">Built around the atheist historian Tom Holland (<em>Dominion</em>), who set out to show Christianity no longer mattered and wrote himself to the edge of faith. This is our benchmark for register.</p>
+  <div class="moment" data-capability="native-prose">
+    <p class="cap">Native prose, to the standard of the Chinese essay</p>
+    <dl>
+      <dt>Holland said</dt><dd class="said">“What is odd is to hear that someone who has suffered, not just execution but the death of a slave…”</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">真正奇怪的，是这一条：这位"神"死了，而且死得像个奴隶。</dd>
+      <dt>In English</dt><dd class="gloss">What is truly strange is this one thing: this "god" died, and died like a slave.</dd>
+      <dt>Why</dt><dd class="why">Holland's spoken sentence runs on through clauses. The Chinese first points ("this one thing"), then lands two short beats, the way a Chinese essayist sets up a reveal.</dd>
+    </dl>
+  </div>
+  <div class="moment" data-capability="register">
+    <p class="cap">Register tuned to the reader</p>
+    <dl>
+      <dt>A review said</dt><dd class="said">“This is not asking if individual secular people can be highly moral and unselfishly committed to others. Of course they can.”</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">Holland问的不是"一个无神论者能不能做好人"——当然可以。</dd>
+      <dt>In English</dt><dd class="gloss">What Holland is asking is not "can an atheist be a good person?" Of course one can.</dd>
+      <dt>Why</dt><dd class="why">The review's formal phrasing becomes the question a secular Chinese reader would actually ask, answered in two plain words, which eases defensiveness before the real question arrives.</dd>
+    </dl>
+  </div>
+  <p class="source"><strong>Source</strong> Tom Holland's <em>Dominion</em>, with interviews and commentary on its thesis: <a href="https://www.thepullrequest.com/p/christ-and-his-endless-resurrections-09a" target="_blank" rel="noopener noreferrer">“Christ and His Endless Resurrections”</a> (The Pull Request), a <a href="https://www.thefp.com/p/tom-holland-historian-christianity-west-world-christmas" target="_blank" rel="noopener noreferrer">Free Press interview</a> with Holland, and a <a href="https://www.thegospelcoalition.org/reviews/dominion-christian-revolution-tom-holland/" target="_blank" rel="noopener noreferrer"><em>Dominion</em> review</a> from The Gospel Coalition.</p>
+  <p class="read"><a href="christianity-shaped-the-west.html">Read the Chinese piece →</a></p>
+</div>
+
+<div class="case">
+  <p class="mode">Translation · a two-part essay</p>
+  <h2><em>Why Judaism?</em></h2>
+  <p class="zh-title" lang="zh">选一座山去守 · 你跪在谁的面前</p>
+  <p class="reach">300 reads on WeChat across both parts, 59% through shared links.</p>
+  <p class="about">Antonio García Martínez, the Silicon Valley veteran who converted to Judaism, on why a life lived as an endless open draft is not a life, and why the commitments with no way back are the ones that make one.</p>
+  <div class="moment" data-capability="terminology">
+    <p class="cap">Consistent terminology</p>
+    <dl>
+      <dt>He wrote</dt><dd class="said">“At some point you do have to 'choose a hill to die on,' because if you don't, you won't really ever have lived at all.”</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">你最终要选一座山去守，不选，你其实从来没有真正活过</dd>
+      <dt>In English</dt><dd class="gloss">In the end you have to choose a hill to hold; if you don't, you have never truly lived.</dd>
+      <dt>Why</dt><dd class="why">We fixed one Chinese phrase for his central idiom, 选一座山去守 ("choose a hill to hold"), and reused it unchanged across both parts, so it works as the series' refrain.</dd>
+    </dl>
+  </div>
+  <div class="moment" data-capability="calques">
+    <p class="cap">Calques and translatese removed</p>
+    <dl>
+      <dt>He wrote</dt><dd class="said">“the cunning ruthlessness of Judith willing to do anything to save her tribe; the self-indulgent hubris of David; the righteous guile of Esther”</dd>
+      <dt>Word for word</dt><dd class="literal">Qualities stacked on names (“Judith's cunning ruthlessness… Esther's righteous guile”), which reads as translated Chinese.</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">朱迪丝（Judith）冷静狠厉，为了救自己的族人，她什么都做得出来；大卫（David）放纵自己；以斯帖（Esther）一面正直，一面会算计</dd>
+      <dt>In English</dt><dd class="gloss">Judith is cool and ruthless: to save her people, there is nothing she won't do. David indulges himself. Esther is upright on one hand, calculating on the other.</dd>
+      <dt>Why</dt><dd class="why">English stacks "the [quality] of [name]"; Chinese prose wants people doing things. Each figure becomes the subject of a short, active clause.</dd>
+    </dl>
+  </div>
+  <p class="source"><strong>Source</strong> Antonio García Martínez, <a href="https://www.thepullrequest.com/p/why-judaism" target="_blank" rel="noopener noreferrer">“Why Judaism? On abandoning secular modernity”</a> and its <a href="https://www.thepullrequest.com/p/why-judaism-part-" target="_blank" rel="noopener noreferrer">second part</a>, The Pull Request.</p>
+  <p class="read"><a href="empty-holy-of-holies-1.html">Read the Chinese piece, part one →</a> · <a href="empty-holy-of-holies-2.html">part two →</a></p>
+</div>
+
+<div class="case">
+  <p class="mode">Translation · a video interview, rendered as a written interview</p>
+  <h2>Lawyer Findlay, and the clinics she wants to close</h2>
+  <p class="zh-title" lang="zh">Findlay 律师，与她想关掉的那些诊所</p>
+  <p class="reach">121 reads on WeChat, 87% through shared links.</p>
+  <p class="about">Kerry-Lynne Findlay, interviewed during her 2026 campaign for the BC Conservative leadership, on the provincial laws she set out to unwind. She won the leadership that May and resigned in September.</p>
+  <div class="moment" data-capability="bridging">
+    <p class="cap">Cultural bridging</p>
+    <dl>
+      <dt>Findlay said</dt><dd class="said">“…because these protections were only in the whereas clause, not put into the actual legislation as I had wanted and other conservatives had wanted, now it's being ignored.”</dd>
+      <dt>We wrote</dt><dd class="wrote" lang="zh">只写在 鉴于条款（whereas clause，立法文本中说明立法意图但不具操作性效力的部分）里，不在正文里，于是这些保护后来无人理会。</dd>
+      <dt>In English</dt><dd class="gloss">…were written only in the "whereas clause" (the part of a legislative text that states its intent but has no operative force), not in the body of the law, so these protections were later ignored.</dd>
+      <dt>Why</dt><dd class="why">We kept her legal term, gave its standard Chinese equivalent, and added a one-line neutral definition, so a reader without legal training can follow her argument.</dd>
+    </dl>
+  </div>
+  <p class="source"><strong>Source</strong> A BC Conservative leadership-campaign interview: <a href="https://youtu.be/nOxMFFtSU9Y" target="_blank" rel="noopener noreferrer">the Findlay-Elston interview</a>.</p>
+  <p class="read"><a href="findlay-bc-conservative.html">Read the Chinese piece →</a></p>
 </div>
 
 <hr>
 
 <footer>
-  <p><a href="../index.html">← Bridge and Light</a></p>
+  <p><a href="../index.html">← Bridge and Light</a> · <a href="../methodology.html">Methodology</a></p>
   <p class="contact"><a href="mailto:bridge.and.light.localization@gmail.com">bridge.and.light.localization@gmail.com</a></p>
-  <p>Bridge and Light is an independent localization practice based in Vancouver, British Columbia, Canada.</p>
+  <p>Bridge and Light is an independent practice based in Vancouver, British Columbia, Canada.</p>
 </footer>
 
 </main>
