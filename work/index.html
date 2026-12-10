@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow"><title>Selected work — Bridge and Light</title><meta name="description" content="Five Chinese pieces of ours, each shown with its English source, the Chinese we published, and the choices that made it work.">
+<meta property="og:type" content="website"><meta property="og:title" content="Selected work — Bridge and Light"><meta property="og:description" content="Five Chinese pieces of ours, each shown with its English source, the Chinese we published, and the choices that made it work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=IBM+Plex+Sans+Condensed:wght@500;600&family=Source+Serif+4:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap">
@@ -122,6 +123,8 @@
 .site .site-nav nav a:hover { box-shadow:inset 0 -2px 0 var(--red); }
 .site main a:hover { color:var(--red); }
 .site a:focus-visible { outline:2px solid var(--red); outline-offset:3px; }
+.site .skip { position:absolute; left:-999px; top:.5rem; }
+.site .skip:focus { left:1.5rem; z-index:10; background:#fff; padding:.5rem .8rem; }
 .site .site-nav nav a, .site .footer-nav a { position:relative; }
 .site .site-nav nav a::after { content:""; position:absolute; inset:-14px -6px; }
 .site .footer-nav a::after { content:""; position:absolute; inset:-12px -4px; }
@@ -130,8 +133,9 @@ html { -webkit-text-size-adjust:100%; } body { margin:0; }
 </style>
 </head>
 <body class="site page-work">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-nav"><a class="brand" href="../index.html">Bridge and Light</a><nav><a href="../methodology.html">Methodology</a><a href="index.html" aria-current="page">Work</a><a class="cta" href="mailto:bridge.and.light.localization@gmail.com">Email us</a></nav></header>
-<main class="wrap">
+<main class="wrap" id="main">
 
 
 <p class="kicker">Selected work</p>
