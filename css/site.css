@@ -24,19 +24,17 @@
 .site .sec p { margin:0 0 .9rem; }
 .site .sec > p { max-width:46rem; }
 .site .sec ul { list-style:none; padding:0; margin:0 0 1rem; }
-.site .sec-what-you-get > ul:first-of-type { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
-.site .sec-what-you-get > ul:first-of-type > li { border-top:1px solid var(--ink); padding-top:.6rem; }
-.site .sec-what-you-get > ul:nth-of-type(2) { columns:2; column-gap:2rem; font-size:.95rem; }
-.site .sec-what-you-get > ul:nth-of-type(2) li { padding-left:1rem; position:relative; break-inside:avoid; }
-.site .sec-what-you-get > ul:nth-of-type(2) li::before { content:"■"; color:var(--red); font-size:.55rem; position:absolute; left:0; top:.45rem; }
-.site .sec-why-not-chatgpt-or-an-agency > ul { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
-.site .sec-why-not-chatgpt-or-an-agency > ul > li { border-top:1px solid var(--ink); padding-top:.6rem; }
-.site .sec-why-not-chatgpt-or-an-agency > ul > li:nth-child(3) { grid-column:1 / -1; }
-.site .sec-why-not-chatgpt-or-an-agency > ul > li:nth-child(3) > ul { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:.8rem; }
-.site .sec-proof-the-content-works p:first-of-type { font-family:"Playfair Display", serif; font-weight:700; font-size:1.7rem; line-height:1.25; }
-.site .sec-3-how-an-engagement-runs { grid-template-columns:1fr; }
-.site .sec-3-how-an-engagement-runs > h2 { grid-row:auto; margin-bottom:1rem; }
-.site .sec-3-how-an-engagement-runs > *:not(h2) { grid-column:1; }
+.site ul.cols-2 { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+.site ul.cols-2 > li { border-top:1px solid var(--ink); padding-top:.6rem; }
+.site ul.cols-2 > li.span-all { grid-column:1 / -1; }
+.site ul.cols-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:.8rem; }
+.site ul.ticks { columns:2; column-gap:2rem; font-size:.95rem; }
+.site ul.ticks li { padding-left:1rem; position:relative; break-inside:avoid; }
+.site ul.ticks li::before { content:"■"; color:var(--red); font-size:.55rem; position:absolute; left:0; top:.45rem; }
+.site p.pull { font-family:"Playfair Display", serif; font-weight:700; font-size:1.7rem; line-height:1.25; }
+.site .sec-wide { grid-template-columns:1fr; }
+.site .sec-wide > h2 { grid-row:auto; margin-bottom:1rem; }
+.site .sec-wide > *:not(h2) { grid-column:1; }
 .site ol { list-style:none; counter-reset:s; padding:0; margin:0; display:grid; grid-template-columns:repeat(4,1fr); border-top:2px solid var(--ink); border-bottom:1px solid var(--ink); }
 .site ol li { counter-increment:s; padding:.9rem 1.1rem 1.2rem; border-right:1px solid var(--hair); border-bottom:1px solid var(--hair); font-size:1.05rem; line-height:1.5; }
 .site ol li:nth-child(4n), .site ol li:last-child { border-right:0; }
@@ -83,7 +81,7 @@
 .site .case .stats-row .stat:first-child { padding-left:0; }
 .site .case .stats-row .num { font-size:1.75rem; }
 @media (max-width:1080px) {
-  .site .sec-why-not-chatgpt-or-an-agency > ul > li:nth-child(3) > ul { grid-template-columns:1fr; gap:.9rem; }
+  .site ul.cols-3 { grid-template-columns:1fr; gap:.9rem; }
 }
 @media (max-width:720px) {
   .site .stats { grid-template-columns:1fr 1fr; row-gap:1rem; }
@@ -95,8 +93,8 @@
   .site .sec { grid-template-columns:1fr; }
   .site .sec > h2 { grid-row:auto; margin-bottom:.8rem; }
   .site .sec > *:not(h2) { grid-column:1; }
-  .site .sec-what-you-get > ul:first-of-type, .site .sec-why-not-chatgpt-or-an-agency > ul, .site .sec-why-not-chatgpt-or-an-agency > ul > li:nth-child(3) > ul { grid-template-columns:1fr; }
-  .site .sec-what-you-get > ul:nth-of-type(2) { columns:1; }
+  .site ul.cols-2, .site ul.cols-3 { grid-template-columns:1fr; }
+  .site ul.ticks { columns:1; }
   .site ol { grid-template-columns:1fr; }
   .site ol li { border-right:0; border-bottom:1px solid var(--hair); }
   .site ol li:nth-child(n+5) { border-bottom:1px solid var(--hair); }
